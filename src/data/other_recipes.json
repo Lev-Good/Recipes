@@ -1,0 +1,384 @@
+[
+  {
+    "category": "חביתות פלוס",
+    "recipes": [
+      {
+        "name": "חביתה עם לחם תירס וזיתים",
+        "filename": "חביתה עם לחם תירס וזיתים.png",
+        "path": "recipes-other/חביתות פלוס/חביתה עם לחם תירס וזיתים.png",
+        "type": "image"
+      },
+      {
+        "name": "חביתת ירק",
+        "filename": "חביתת ירק.jpg",
+        "path": "recipes-other/חביתות פלוס/חביתת ירק.jpg",
+        "type": "image"
+      },
+      {
+        "name": "חביתת לחם פלוס",
+        "filename": "חביתת לחם פלוס.png",
+        "path": "recipes-other/חביתות פלוס/חביתת לחם פלוס.png",
+        "type": "image"
+      },
+      {
+        "name": "פיתה עם ביצה בתנור",
+        "filename": "פיתה עם ביצה בתנור.png",
+        "path": "recipes-other/חביתות פלוס/פיתה עם ביצה בתנור.png",
+        "type": "image"
+      },
+      {
+        "name": "פיתות עם עינים",
+        "filename": "פיתות עם עינים.jpg",
+        "path": "recipes-other/חביתות פלוס/פיתות עם עינים.jpg",
+        "type": "image"
+      },
+      {
+        "name": "שאריות חלה של שבת בתנור",
+        "filename": "שאריות חלה של שבת בתנור.jpg",
+        "path": "recipes-other/חביתות פלוס/שאריות חלה של שבת בתנור.jpg",
+        "type": "image"
+      }
+    ]
+  },
+  {
+    "category": "מרכזי",
+    "recipes": [
+      {
+        "name": "חזה_עוף_על_מצע_תפוחי_אדמה_ובטטה",
+        "filename": "חזה_עוף_על_מצע_תפוחי_אדמה_ובטטה.jpg",
+        "path": "recipes-other/מרכזי/חזה_עוף_על_מצע_תפוחי_אדמה_ובטטה.jpg",
+        "type": "image"
+      },
+      {
+        "name": "סלמון בשום ודבש",
+        "filename": "סלמון בשום ודבש.jpg",
+        "path": "recipes-other/מרכזי/סלמון בשום ודבש.jpg",
+        "type": "image"
+      },
+      {
+        "name": "סמבוסק_טונה(1)",
+        "filename": "סמבוסק_טונה(1).jpg",
+        "path": "recipes-other/מרכזי/סמבוסק_טונה(1).jpg",
+        "type": "image"
+      },
+      {
+        "name": "עוף_בגריל",
+        "filename": "עוף_בגריל.jpg",
+        "path": "recipes-other/מרכזי/עוף_בגריל.jpg",
+        "type": "image"
+      },
+      {
+        "name": "פלפלים ממולאים בשר ואורז",
+        "filename": "פלפלים ממולאים בשר ואורז.jpg",
+        "path": "recipes-other/מרכזי/פלפלים ממולאים בשר ואורז.jpg",
+        "type": "image"
+      },
+      {
+        "name": "פסטה עם טונה ברוטב אדום",
+        "filename": "פסטה עם טונה ברוטב אדום.jpg",
+        "path": "recipes-other/מרכזי/פסטה עם טונה ברוטב אדום.jpg",
+        "type": "image"
+      },
+      {
+        "name": "שווארמה עוף",
+        "filename": "שווארמה עוף.jpg",
+        "path": "recipes-other/מרכזי/שווארמה עוף.jpg",
+        "type": "image"
+      }
+    ]
+  },
+  {
+    "category": "מרק",
+    "recipes": [
+      {
+        "name": "מרק בצל חלבי",
+        "filename": "מרק בצל חלבי.jpg",
+        "path": "recipes-other/מרק/מרק בצל חלבי.jpg",
+        "type": "image"
+      },
+      {
+        "name": "מרק ירקות לקוסקוס",
+        "filename": "מרק ירקות לקוסקוס.jpg",
+        "path": "recipes-other/מרק/מרק ירקות לקוסקוס.jpg",
+        "type": "image"
+      }
+    ]
+  },
+  {
+    "category": "סלט",
+    "recipes": [
+      {
+        "name": "סלט אבוקדו וירקות",
+        "filename": "סלט אבוקדו וירקות.jpg",
+        "path": "recipes-other/סלט/סלט אבוקדו וירקות.jpg",
+        "type": "image"
+      },
+      {
+        "name": "סלט חסה בטטה רטוב דבש",
+        "filename": "סלט חסה בטטה רטוב דבש.jpg",
+        "path": "recipes-other/סלט/סלט חסה בטטה רטוב דבש.jpg",
+        "type": "image"
+      },
+      {
+        "name": "סלט פטריות וביצים",
+        "filename": "סלט פטריות וביצים.jpg",
+        "path": "recipes-other/סלט/סלט פטריות וביצים.jpg",
+        "type": "image"
+      },
+      {
+        "name": "סלט תירס צבעוני",
+        "filename": "סלט תירס צבעוני.jpg",
+        "path": "recipes-other/סלט/סלט תירס צבעוני.jpg",
+        "type": "image"
+      },
+      {
+        "name": "סלט_חסה_ברוטב_חמוץ_מתוק ",
+        "filename": "סלט_חסה_ברוטב_חמוץ_מתוק .jpg",
+        "path": "recipes-other/סלט/סלט_חסה_ברוטב_חמוץ_מתוק .jpg",
+        "type": "image"
+      }
+    ]
+  },
+  {
+    "category": "עוגות ועוגיות",
+    "recipes": [
+      {
+        "name": "אזני_המן_הכי_מוצלחים_שיש",
+        "filename": "אזני_המן_הכי_מוצלחים_שיש.jpg",
+        "path": "recipes-other/עוגות ועוגיות/אזני_המן_הכי_מוצלחים_שיש.jpg",
+        "type": "image"
+      },
+      {
+        "name": "כדורי שוקולד - מתכון קל, מהיר וטעים!! - מתכונים ב-10 דקות",
+        "filename": "כדורי שוקולד - מתכון קל, מהיר וטעים!! - מתכונים ב-10 דקות.pdf",
+        "path": "recipes-other/עוגות ועוגיות/כדורי שוקולד - מתכון קל, מהיר וטעים!! - מתכונים ב-10 דקות.pdf",
+        "type": "pdf"
+      },
+      {
+        "name": "מתכון עוגיות נס קפה",
+        "filename": "מתכון עוגיות נס קפה.png",
+        "path": "recipes-other/עוגות ועוגיות/מתכון עוגיות נס קפה.png",
+        "type": "image"
+      },
+      {
+        "name": "עוגה_כושית_כשרה_לפסח",
+        "filename": "עוגה_כושית_כשרה_לפסח.jpg",
+        "path": "recipes-other/עוגות ועוגיות/עוגה_כושית_כשרה_לפסח.jpg",
+        "type": "image"
+      },
+      {
+        "name": "עוגות נשמר מחדש",
+        "filename": "עוגות נשמר מחדש.pdf",
+        "path": "recipes-other/עוגות ועוגיות/עוגות נשמר מחדש.pdf",
+        "type": "pdf"
+      },
+      {
+        "name": "עוגיות _רעידת_אדמה",
+        "filename": "עוגיות _רעידת_אדמה.jpg",
+        "path": "recipes-other/עוגות ועוגיות/עוגיות _רעידת_אדמה.jpg",
+        "type": "image"
+      },
+      {
+        "name": "עוגיות צורות קריספיות",
+        "filename": "עוגיות צורות קריספיות.jpg",
+        "path": "recipes-other/עוגות ועוגיות/עוגיות צורות קריספיות.jpg",
+        "type": "image"
+      },
+      {
+        "name": "עוגיות שוקולד צ'יפס",
+        "filename": "עוגיות שוקולד צ'יפס.jpg",
+        "path": "recipes-other/עוגות ועוגיות/עוגיות שוקולד צ'יפס.jpg",
+        "type": "image"
+      },
+      {
+        "name": "עוגת_טורט_קינמוון_נהדרת(1)",
+        "filename": "עוגת_טורט_קינמוון_נהדרת(1).jpg",
+        "path": "recipes-other/עוגות ועוגיות/עוגת_טורט_קינמוון_נהדרת(1).jpg",
+        "type": "image"
+      }
+    ]
+  },
+  {
+    "category": "פשטידות",
+    "recipes": [
+      {
+        "name": "פשטידת שיבולת שועל במחבת(2)",
+        "filename": "פשטידת שיבולת שועל במחבת(2).jpg",
+        "path": "recipes-other/פשטידות/פשטידת שיבולת שועל במחבת(2).jpg",
+        "type": "image"
+      },
+      {
+        "name": "פשטידת_תירס_חלבית",
+        "filename": "פשטידת_תירס_חלבית.jpg",
+        "path": "recipes-other/פשטידות/פשטידת_תירס_חלבית.jpg",
+        "type": "image"
+      }
+    ]
+  },
+  {
+    "category": "שוקו וכדומה",
+    "recipes": [
+      {
+        "name": "מתכון לשוקו 1",
+        "filename": "מתכון לשוקו 1.png",
+        "path": "recipes-other/שוקו וכדומה/מתכון לשוקו 1.png",
+        "type": "image"
+      },
+      {
+        "name": "סוג של אייס קפה",
+        "filename": "סוג של אייס קפה.jpg",
+        "path": "recipes-other/שוקו וכדומה/סוג של אייס קפה.jpg",
+        "type": "image"
+      },
+      {
+        "name": "סחלב חם ומתוק",
+        "filename": "סחלב חם ומתוק.jpg",
+        "path": "recipes-other/שוקו וכדומה/סחלב חם ומתוק.jpg",
+        "type": "image"
+      },
+      {
+        "name": "שוקו 2",
+        "filename": "שוקו 2.png",
+        "path": "recipes-other/שוקו וכדומה/שוקו 2.png",
+        "type": "image"
+      }
+    ]
+  },
+  {
+    "category": "כללי",
+    "recipes": [
+      {
+        "name": "אנטיפסטי בתנור",
+        "filename": "אנטיפסטי בתנור.jpg",
+        "path": "recipes-other/אנטיפסטי בתנור.jpg",
+        "type": "image"
+      },
+      {
+        "name": "גלידת תותים בשכבות",
+        "filename": "גלידת תותים בשכבות.jpg",
+        "path": "recipes-other/גלידת תותים בשכבות.jpg",
+        "type": "image"
+      },
+      {
+        "name": "חוברת מתכונים חגים תשפג (1) (1)",
+        "filename": "חוברת מתכונים חגים תשפג (1) (1).pdf",
+        "path": "recipes-other/חוברת מתכונים חגים תשפג (1) (1).pdf",
+        "type": "pdf"
+      },
+      {
+        "name": "חוברת-מתכונים-מהירים-לדיאטה-FoodsDictionary",
+        "filename": "חוברת-מתכונים-מהירים-לדיאטה-FoodsDictionary.pdf",
+        "path": "recipes-other/חוברת-מתכונים-מהירים-לדיאטה-FoodsDictionary.pdf",
+        "type": "pdf"
+      },
+      {
+        "name": "חטיף אצבעות שוקולד(1)",
+        "filename": "חטיף אצבעות שוקולד(1).jpg",
+        "path": "recipes-other/חטיף אצבעות שוקולד(1).jpg",
+        "type": "image"
+      },
+      {
+        "name": "חציל פיצה",
+        "filename": "חציל פיצה.jpg",
+        "path": "recipes-other/חציל פיצה.jpg",
+        "type": "image"
+      },
+      {
+        "name": "טונה_ברסק_עגבניות",
+        "filename": "טונה_ברסק_עגבניות.jpg",
+        "path": "recipes-other/טונה_ברסק_עגבניות.jpg",
+        "type": "image"
+      },
+      {
+        "name": "טעם של חגיגה. ספר המתכונים של סלברייט",
+        "filename": "טעם של חגיגה. ספר המתכונים של סלברייט.pdf",
+        "path": "recipes-other/טעם של חגיגה. ספר המתכונים של סלברייט.pdf",
+        "type": "pdf"
+      },
+      {
+        "name": "ירקות מאודים- מהיר הכנה",
+        "filename": "ירקות מאודים- מהיר הכנה.jpg",
+        "path": "recipes-other/ירקות מאודים- מהיר הכנה.jpg",
+        "type": "image"
+      },
+      {
+        "name": "לחם קוביות מתובלות בתנור",
+        "filename": "לחם קוביות מתובלות בתנור.png",
+        "path": "recipes-other/לחם קוביות מתובלות בתנור.png",
+        "type": "image"
+      },
+      {
+        "name": "מטעמים של פסח מהאגדות סלברייט",
+        "filename": "מטעמים של פסח מהאגדות סלברייט.pdf",
+        "path": "recipes-other/מטעמים של פסח מהאגדות סלברייט.pdf",
+        "type": "pdf"
+      },
+      {
+        "name": "מתכוני פסח",
+        "filename": "מתכוני פסח.pdf",
+        "path": "recipes-other/מתכוני פסח.pdf",
+        "type": "pdf"
+      },
+      {
+        "name": "מתכונים לפסח2",
+        "filename": "מתכונים לפסח2.pdf",
+        "path": "recipes-other/מתכונים לפסח2.pdf",
+        "type": "pdf"
+      },
+      {
+        "name": "נגיסי גבינה",
+        "filename": "נגיסי גבינה.jpg",
+        "path": "recipes-other/נגיסי גבינה.jpg",
+        "type": "image"
+      },
+      {
+        "name": "סירות לחמניות ממולאות גבינות",
+        "filename": "סירות לחמניות ממולאות גבינות.jpg",
+        "path": "recipes-other/סירות לחמניות ממולאות גבינות.jpg",
+        "type": "image"
+      },
+      {
+        "name": "סמבוסק_פיצה",
+        "filename": "סמבוסק_פיצה.jpg",
+        "path": "recipes-other/סמבוסק_פיצה.jpg",
+        "type": "image"
+      },
+      {
+        "name": "קטוצקעס",
+        "filename": "קטוצקעס.jpg",
+        "path": "recipes-other/קטוצקעס.jpg",
+        "type": "image"
+      },
+      {
+        "name": "קציצות_טונה",
+        "filename": "קציצות_טונה.jpg",
+        "path": "recipes-other/קציצות_טונה.jpg",
+        "type": "image"
+      },
+      {
+        "name": "שבועות של טעם מסלברייט",
+        "filename": "שבועות של טעם מסלברייט.pdf",
+        "path": "recipes-other/שבועות של טעם מסלברייט.pdf",
+        "type": "pdf"
+      },
+      {
+        "name": "שבלולי_פיצה(1)",
+        "filename": "שבלולי_פיצה(1).jpg",
+        "path": "recipes-other/שבלולי_פיצה(1).jpg",
+        "type": "image"
+      },
+      {
+        "name": "שקשוקת חצילים מפנקת",
+        "filename": "שקשוקת חצילים מפנקת.jpg",
+        "path": "recipes-other/שקשוקת חצילים מפנקת.jpg",
+        "type": "image"
+      },
+      {
+        "name": "תפוחי אדמה ופטריות מוקרמים בתנור",
+        "filename": "תפוחי אדמה ופטריות מוקרמים בתנור.jpg",
+        "path": "recipes-other/תפוחי אדמה ופטריות מוקרמים בתנור.jpg",
+        "type": "image"
+      }
+    ]
+  }
+]
